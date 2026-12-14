@@ -1,0 +1,6 @@
+# Sample filtered report (illustrative)
+
+- [AI视频] Seedance 新模型发布……
+- [城市文旅] 某古城夜游走红……
+
+> Illustrative format only, not real data. 仅为格式示例，非真实数据。
